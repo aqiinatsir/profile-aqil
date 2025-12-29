@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Saya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <div class="header">
+        <div class="header-content">
+            <div class="hero-image-container" id="heroContainer">
+                <img id="heroImage" src="hero.jpg" alt="Hero ImageFoto Profil">
+            </div>
+            <h1>Muhammad Aqil</h1>
+            <p>Web Developer & Designer</p>
+            <p class="upload-hint">Klik gambar untuk mengubah foto profil</p>
+            <input type="file" id="imageInput" accept="image/*">
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <div class="section" id="about">
+        <div class="section-content">
+            <h2>Tentang Saya</h2>
+            <p>Halo! Saya adalah seorang web developer dengan passion dalam menciptakan pengalaman digital yang menarik dan interaktif. Saya memiliki keahlian dalam HTML, CSS, JavaScript, dan berbagai framework modern. Saya percaya bahwa desain yang baik dan kode yang bersih adalah kunci untuk menciptakan website yang sempurna. Setiap proyek adalah kesempatan untuk belajar dan berkembang lebih baik.</p>
+        </div>
+    </div>
+
+    <!-- Education Section -->
+    <div class="section" id="education">
+        <div class="section-content">
+            <h2>Pendidikan</h2>
+            <div class="education-item">
+                <h3>Sarjana Teknik Informatika</h3>
+                <p>Universitas ABC - 2020-2024</p>
+            </div>
+            <div class="education-item">
+                <h3>Bootcamp Web Development</h3>
+                <p>CodeCamp Academy - 2023</p>
+            </div>
+            <div class="education-item">
+                <h3>Sertifikasi Frontend Development</h3>
+                <p>Coursera - 2022</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Calculator Section -->
+    <div class="section" id="calculator">
+        <div class="section-content">
+            <h2>Kalkulator</h2>
+            <div class="calculator-container">
+                <div class="display" id="display">0</div>
+                <div class="calculator-buttons">
+                    <button class="clear" onclick="clearDisplay()">C</button>
+                    <button class="backspace" onclick="backspace()">⌫</button>
+                    <button class="operator" onclick="appendOperator('/')">÷</button>
+                    <button class="operator" onclick="appendOperator('*')">×</button>
+                    <button class="number" onclick="appendNumber('7')">7</button>
+                    <button class="number" onclick="appendNumber('8')">8</button>
+                    <button class="number" onclick="appendNumber('9')">9</button>
+                    <button class="operator" onclick="appendOperator('-')">−</button>
+                    <button class="number" onclick="appendNumber('4')">4</button>
+                    <button class="number" onclick="appendNumber('5')">5</button>
+                    <button class="number" onclick="appendNumber('6')">6</button>
+                    <button class="operator" onclick="appendOperator('+')">+</button>
+                    <button class="number" onclick="appendNumber('1')">1</button>
+                    <button class="number" onclick="appendNumber('2')">2</button>
+                    <button class="number" onclick="appendNumber('3')">3</button>
+                    <button class="decimal" onclick="appendNumber('.')">.</button>
+                    <button class="number" onclick="appendNumber('0')">0</button>
+                    <button class="equals" onclick="calculate()">=</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Videos Section -->
+    <div class="section" id="videos">
+        <div class="section-content">
+            <h2>Video YouTube Favorit</h2>
+            <div class="videos-container">
+                <!-- Video 1 -->
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/SeofYvvwjGA" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                    <div class="video-title">Video Tutorial 1</div>
+                </div>
+
+                <!-- Video 2 -->
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/zMedMJfpnWk" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                    <div class="video-title">Video Tutorial 2</div>
+                </div>
+
+                <!-- Video 3 -->
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/4Q-lkJFZu4s" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                    <div class="video-title">Video Tutorial 3</div>
+                </div>
+
+                <!-- Video 4 -->
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/NKTXl_t1Lio" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                    <div class="video-title">Video Tutorial 4</div>
+                </div>
+
+                <!-- Video 5 -->
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/4Q-lkJFZu4s" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                    <div class="video-title">Video Tutorial 5</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

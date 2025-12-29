@@ -1,0 +1,287 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header Section */
+.header {
+    background-color: #061E29;
+    padding: 40px 20px;
+    text-align: center;
+    width: 100%;
+}
+
+.header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.hero-image-container {
+    width: 200px;
+    height: 200px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid #1D546D;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.hero-image-container:hover {
+    transform: scale(1.05);
+}
+
+.hero-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.header h1 {
+    color: white;
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.header p {
+    color: #1D546D;
+    font-size: 1.1em;
+}
+
+#imageInput {
+    display: none;
+}
+
+.upload-hint {
+    color: #1D546D;
+    font-size: 0.9em;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+/* Body Sections */
+.section {
+    width: 100%;
+    padding: 40px 20px;
+}
+
+.section-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+/* About Section */
+#about {
+    background-color: #1D546D;
+    color: white;
+}
+
+#about h2 {
+    color: #F3F4F4;
+}
+
+#about p {
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+/* Education Section */
+#education {
+    background-color: #5F9598;
+    color: white;
+}
+
+#education h2 {
+    color: #F3F4F4;
+}
+
+.education-item {
+    margin: 15px 0;
+    padding: 15px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-left: 4px solid #F3F4F4;
+    border-radius: 4px;
+}
+
+.education-item h3 {
+    font-size: 1.2em;
+    margin-bottom: 5px;
+}
+
+/* Calculator Section */
+#calculator {
+    background-color: #061E29;
+    color: white;
+    width: 100%;
+}
+
+#calculator h2 {
+    color: #F3F4F4;
+}
+
+.calculator-container {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 400px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    margin: 20px auto;
+}
+
+.display {
+    background-color: #061E29;
+    color: #F3F4F4;
+    font-size: 1.5em;
+    padding: 15px;
+    border-radius: 5px;
+    text-align: right;
+    margin-bottom: 20px;
+    word-wrap: break-word;
+    min-height: 40px;
+}
+
+.calculator-buttons {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+}
+
+button {
+    padding: 20px;
+    font-size: 1.2em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+.number, .decimal {
+    background-color: #1D546D;
+    color: white;
+}
+
+.number:hover, .decimal:hover {
+    background-color: #0d3a4d;
+}
+
+.operator {
+    background-color: #5F9598;
+    color: white;
+}
+
+.operator:hover {
+    background-color: #4a7a7d;
+}
+
+.equals {
+    background-color: #061E29;
+    color: white;
+    grid-column: span 2;
+    border: 2px solid #5F9598;
+}
+
+.equals:hover {
+    background-color: #0a2f3d;
+}
+
+.clear {
+    background-color: #d9534f;
+    color: white;
+}
+
+.clear:hover {
+    background-color: #c9302c;
+}
+
+.backspace {
+    background-color: #f0ad4e;
+    color: white;
+}
+
+.backspace:hover {
+    background-color: #ec971f;
+}
+
+/* Videos Section */
+#videos {
+    background-color: #061E29;
+    color: white;
+    width: 100%;
+}
+
+#videos h2 {
+    color: #F3F4F4;
+}
+
+.videos-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.video-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+    border: 1px solid rgba(95, 149, 152, 0.3);
+}
+
+.video-card:hover {
+    transform: translateY(-5px);
+}
+
+.video-wrapper {
+    width: 100%;
+    padding-bottom: 56.25%;
+    position: relative;
+    height: 0;
+    overflow: hidden;
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.video-title {
+    padding: 15px;
+    font-weight: bold;
+    color: #F3F4F4;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .header h1 {
+        font-size: 2em;
+    }
+
+    .calculator-buttons {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .equals {
+        grid-column: span 2;
+    }
+
+    .videos-container {
+        grid-template-columns: 1fr;
+    }
+}
